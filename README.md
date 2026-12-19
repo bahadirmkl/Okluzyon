@@ -2,13 +2,9 @@
 
 Diş hekimleri için tarayıcıda çalışan 3B sanal artikülatör ve oklüzyon analizi uygulaması. Üst ve alt çene 3B mesh modelleri (STL/OBJ/PLY/GLB) üzerinde çene hareketlerini simüle eder, BVH hızlandırmalı temas ve mesafe haritası üretir, sanal aşındırma uygular ve otomatik oklüzyon hizalaması yapar.
 
-| İstirahat Oklüzyonu & Temas Haritası | Yakın Plan Temas Analizi |
+| 3B Oklüzyon & BVH Temas Haritası | Otomatik Oklüzyon Hizalama (SE(3) Çözücü) |
 |---|---|
-| ![Oklüzyon genel görünüm](screenshots/occlusion-rest.png) | ![Oklüzyon yakın plan](screenshots/occlusal-closeup.png) |
-
-| Otomatik Oklüzyon Hizalama | Artikülatör Hareket İzi |
-|---|---|
-| ![Otomatik hizalama sonucu](screenshots/auto-align-result.png) | ![Artikülatör hareket izi](screenshots/articulator-trail.png) |
+| ![Oklüzyon 3B temas haritası](screenshots/okluzyon_main.png) | ![Otomatik oklüzyon hizalama](screenshots/okluzyon_auto.png) |
 
 ---
 
